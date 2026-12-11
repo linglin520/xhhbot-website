@@ -8,8 +8,8 @@
       "commands": [
         {
           "command": "/help",
-          "title": "鳕烩烩网站",
-          "description": "获取本网站链接，在网页中查找全部指令。",
+          "title": "全部指令",
+          "description": "打开鳕烩烩指令目录。群聊和私聊均可使用。",
           "example": "/help"
         },
         {
@@ -127,6 +127,12 @@
           "title": "随机选歌",
           "description": "可按难度、等级和常驻标签筛选。",
           "example": "/dj 抽 SC12"
+        },
+        {
+          "command": "/dj 难度 <难度> [页码]",
+          "title": "按难度查歌",
+          "description": "按当前键位列出指定难度的歌曲，每页 100 首。可加 6B 指定键位，末尾加 2页 翻页。",
+          "example": "/dj 难度 SC14"
         },
         {
           "command": "/dj 最近",
